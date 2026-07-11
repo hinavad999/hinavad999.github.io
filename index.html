@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hina Vadchhedia — Leadership Development & Culture Transformation</title>
+<meta name="description" content="Hina Vadchhedia — Leadership Development & Culture Transformation Leader. 23 years building leadership capability and values-driven culture.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#182420;
+    --paper:#EFF1EA;
+    --paper-2:#E5E8DE;
+    --gold:#B07C33;
+    --gold-dim:#B07C3322;
+    --sage:#5C7A69;
+    --sage-deep:#324A3F;
+    --deep:#152420;
+    --deep-2:#1E332C;
+    --cream-line:#00000014;
+    --max:1080px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'Inter',sans-serif;
+    font-size:17px;
+    line-height:1.6;
+  }
+  h1,h2,h3{
+    font-family:'Fraunces',serif;
+    font-weight:600;
+    margin:0;
+    color:var(--deep);
+  }
+  .label{
+    font-family:'Space Mono',monospace;
+    text-transform:uppercase;
+    letter-spacing:0.12em;
+    font-size:0.72rem;
+    color:var(--gold);
+    font-weight:700;
+  }
+  a{color:inherit;}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 32px;}
+  img{display:block;max-width:100%;}
+
+  /* ---------- HERO ---------- */
+  .hero{
+    position:relative;
+    background:var(--deep);
+    color:#EDEEE6;
+    overflow:hidden;
+    padding:120px 0 90px;
+  }
+  .hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr 0.85fr;gap:56px;align-items:center;}
+  .rings{
+    position:absolute;
+    right:-180px; top:50%; transform:translateY(-50%);
+    width:900px; height:900px;
+    z-index:1;
+    opacity:0.55;
+  }
+  .hero-eyebrow{color:var(--gold);font-family:'Space Mono',monospace;letter-spacing:0.14em;text-transform:uppercase;font-size:0.78rem;font-weight:700;}
+  .hero h1{
+    font-size:clamp(2.6rem,5vw,4rem);
+    color:#F7F6EF;
+    line-height:1.05;
+    margin:16px 0 18px;
+  }
+  .hero h1 em{font-style:italic;color:var(--gold);}
+  .hero p.tagline{
+    font-size:1.15rem;
+    color:#C7CCC1;
+    max-width:520px;
+    margin-bottom:34px;
+  }
+  .pills{display:flex;flex-wrap:wrap;gap:12px;}
+  .pill{
+    display:inline-flex;align-items:center;gap:8px;
+    border:1px solid #FFFFFF33;
+    padding:9px 16px;border-radius:100px;
+    font-size:0.88rem;color:#EDEEE6;text-decoration:none;
+    transition:background 0.2s ease, border-color .2s ease;
+  }
+  .pill:hover{background:#FFFFFF14;border-color:#FFFFFF66;}
+  .hero-photo{
+    position:relative;
+    border-radius:6px;
+    overflow:hidden;
+    aspect-ratio:4/5;
+    box-shadow:0 30px 60px -20px #00000070;
+  }
+  .hero-photo img{width:100%;height:100%;object-fit:cover;}
+  .hero-photo::after{
+    content:"";position:absolute;inset:0;
+    box-shadow:inset 0 0 0 1px #FFFFFF22;
+    border-radius:6px;
+  }
+  .hero-caption{
+    position:absolute;left:14px;bottom:14px;right:14px;
+    font-family:'Space Mono',monospace;font-size:0.68rem;
+    color:#F1EFE6; background:#15242099; backdrop-filter:blur(3px);
+    padding:8px 10px;border-radius:3px;letter-spacing:0.02em;
+  }
+
+  /* ---------- SECTION SHELL ---------- */
+  section{padding:86px 0;}
+  .section-head{margin-bottom:44px;max-width:640px;}
+  .section-head h2{font-size:clamp(1.7rem,3vw,2.3rem);margin-top:10px;}
+  .rule{height:1px;background:var(--cream-line);}
+
+  /* ---------- ABOUT ---------- */
+  .about-grid{display:grid;grid-template-columns:0.9fr 1.1fr;gap:64px;align-items:start;}
+  .about-grid p{margin:0 0 18px;color:#31413A;font-size:1.02rem;}
+  .stat-block{display:flex;flex-direction:column;gap:26px;}
+  .stat{border-left:2px solid var(--gold);padding-left:18px;}
+  .stat .num{font-family:'Fraunces',serif;font-size:2.4rem;font-weight:600;color:var(--sage-deep);line-height:1;}
+  .stat .desc{font-size:0.92rem;color:#5A6259;margin-top:4px;}
+
+  /* ---------- TIMELINE (growth rings motif) ---------- */
+  .timeline{position:relative;margin-top:20px;}
+  .timeline::before{
+    content:"";position:absolute;left:29px;top:8px;bottom:8px;width:1px;
+    background:linear-gradient(to bottom, var(--gold), var(--sage) 40%, var(--cream-line) 100%);
+  }
+  .t-item{position:relative;padding-left:76px;margin-bottom:44px;}
+  .t-item:last-child{margin-bottom:0;}
+  .t-ring{
+    position:absolute;left:0;top:2px;
+    width:60px;height:60px;border-radius:50%;
+    display:flex;align-items:center;justify-content:center;
+    background:var(--paper);
+    border:1.5px solid var(--gold);
+  }
+  .t-ring::before{content:"";position:absolute;inset:8px;border-radius:50%;border:1px solid var(--gold);opacity:0.5;}
+  .t-ring::after{content:"";position:absolute;inset:16px;border-radius:50%;background:var(--gold);opacity:0.85;}
+  .t-item.current .t-ring{border-color:var(--sage-deep);width:70px;height:70px;left:-5px;}
+  .t-item.current .t-ring::before{border-color:var(--sage-deep);}
+  .t-item.current .t-ring::after{background:var(--sage-deep);inset:14px;}
+  .t-date{font-family:'Space Mono',monospace;font-size:0.75rem;color:var(--gold);letter-spacing:0.04em;text-transform:uppercase;}
+  .t-item.current .t-date{color:var(--sage-deep);font-weight:700;}
+  .t-role{font-family:'Fraunces',serif;font-size:1.32rem;font-weight:600;margin:4px 0 2px;color:var(--deep);}
+  .t-org{font-size:0.95rem;color:#5C7A69;font-weight:600;margin-bottom:8px;}
+  .t-desc{color:#3B473F;font-size:0.96rem;max-width:640px;}
+
+  /* ---------- SPOTLIGHT ---------- */
+  .spotlight{
+    background:var(--sage-deep);
+    color:#EFF1E9;
+  }
+  .spotlight .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;}
+  .spotlight h2{color:#F5F4EC;}
+  .spotlight .label{color:#D8C084;}
+  .spotlight p{color:#D3DBCF;font-size:1.02rem;}
+  .spotlight-img{border-radius:6px;overflow:hidden;box-shadow:0 24px 48px -16px #00000060;}
+  .spotlight-img img{width:100%;}
+  .tag-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px;}
+  .tag{
+    border:1px solid #FFFFFF3A;border-radius:100px;padding:6px 14px;
+    font-size:0.82rem;color:#EDEEE6;font-family:'Space Mono',monospace;
+  }
+
+  /* ---------- INITIATIVES ---------- */
+  .init-grid{
+    display:grid;grid-template-columns:repeat(3,1fr);gap:18px;
+  }
+  .init-card{
+    background:var(--paper);border:1px solid var(--cream-line);border-radius:8px;
+    overflow:hidden;display:flex;flex-direction:column;
+  }
+  .init-card.photo img{width:100%;height:150px;object-fit:cover;}
+  .init-body{padding:18px 20px;}
+  .init-title{font-family:'Fraunces',serif;font-weight:600;font-size:1.02rem;color:var(--deep);margin-bottom:6px;}
+  .init-desc{font-size:0.88rem;color:#5A6259;}
+  .init-card.text-only{justify-content:center;padding:22px 20px;}
+  .init-card.text-only .init-title{margin-bottom:8px;}
+
+  /* ---------- COMPETENCIES ---------- */
+  .comp-grid{
+    display:grid;grid-template-columns:repeat(3,1fr);gap:1px;
+    background:var(--cream-line);
+    border:1px solid var(--cream-line);
+    border-radius:8px;overflow:hidden;
+  }
+  .comp-cell{background:var(--paper);padding:26px 24px;min-height:120px;display:flex;flex-direction:column;justify-content:center;}
+  .comp-cell .idx{font-family:'Space Mono',monospace;font-size:0.7rem;color:var(--gold);margin-bottom:8px;}
+  .comp-cell .title{font-family:'Fraunces',serif;font-size:1.08rem;font-weight:600;color:var(--deep);}
+
+  /* ---------- GALLERY ---------- */
+  .gallery{display:grid;grid-template-columns:1.4fr 1fr 1fr;grid-auto-rows:190px;grid-auto-flow:row dense;gap:14px;}
+  .gallery img{width:100%;height:100%;object-fit:cover;border-radius:6px;}
+  .g1{grid-row:span 2;}
+  .gallery figure{margin:0;position:relative;overflow:hidden;border-radius:6px;height:100%;}
+  .gallery figcaption{
+    position:absolute;left:10px;bottom:10px;right:10px;
+    font-family:'Space Mono',monospace;font-size:0.66rem;color:#F4F2E9;
+    background:#15242099;padding:6px 9px;border-radius:3px;
+  }
+
+  /* ---------- EDUCATION / CERTS ---------- */
+  .edu-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;}
+  .edu-list{list-style:none;padding:0;margin:0;}
+  .edu-list li{padding:14px 0;border-bottom:1px solid var(--cream-line);}
+  .edu-list li:last-child{border-bottom:none;}
+  .edu-year{font-family:'Space Mono',monospace;font-size:0.72rem;color:var(--gold);display:block;margin-bottom:2px;}
+  .edu-name{font-weight:600;color:var(--deep);}
+  .edu-sub{font-size:0.88rem;color:#5A6259;}
+
+  /* ---------- FOOTER ---------- */
+  footer{
+    background:var(--deep);color:#DCDFD6;padding:70px 0 40px;
+  }
+  footer .wrap{display:flex;flex-direction:column;align-items:flex-start;gap:26px;}
+  footer h2{color:#F5F4EC;font-size:clamp(1.8rem,4vw,2.6rem);}
+  .contact-row{display:flex;flex-wrap:wrap;gap:16px;}
+  .contact-pill{
+    border:1px solid #FFFFFF33;border-radius:100px;padding:12px 20px;
+    text-decoration:none;color:#EDEEE6;font-size:0.92rem;display:flex;gap:8px;align-items:center;
+  }
+  .contact-pill:hover{background:#FFFFFF14;}
+  .foot-note{font-size:0.78rem;color:#8A9288;margin-top:30px;font-family:'Space Mono',monospace;}
+
+  @media (max-width:860px){
+    .hero .wrap{grid-template-columns:1fr;}
+    .hero-photo{max-width:340px;}
+    .rings{display:none;}
+    .about-grid{grid-template-columns:1fr;}
+    .spotlight .wrap{grid-template-columns:1fr;}
+    .comp-grid{grid-template-columns:1fr 1fr;}
+    .init-grid{grid-template-columns:1fr 1fr;}
+    .gallery{grid-template-columns:1fr 1fr;}
+    .g1{grid-row:auto;grid-column:1/3;}
+    .edu-grid{grid-template-columns:1fr;}
+    section{padding:56px 0;}
+    .wrap{padding:0 20px;}
+  }
+  @media (max-width:520px){
+    .comp-grid{grid-template-columns:1fr;}
+    .init-grid{grid-template-columns:1fr;}
+    .gallery{grid-template-columns:1fr;}
+    .g1{grid-column:auto;}
+  }
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <svg class="rings" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+    <circle cx="200" cy="200" r="190" fill="none" stroke="#B07C33" stroke-width="1"/>
+    <circle cx="200" cy="200" r="160" fill="none" stroke="#B07C33" stroke-width="1" opacity="0.8"/>
+    <circle cx="200" cy="200" r="128" fill="none" stroke="#5C7A69" stroke-width="1" opacity="0.7"/>
+    <circle cx="200" cy="200" r="96" fill="none" stroke="#B07C33" stroke-width="1" opacity="0.6"/>
+    <circle cx="200" cy="200" r="66" fill="none" stroke="#5C7A69" stroke-width="1" opacity="0.5"/>
+    <circle cx="200" cy="200" r="38" fill="none" stroke="#B07C33" stroke-width="1" opacity="0.5"/>
+    <circle cx="200" cy="200" r="14" fill="#B07C33" opacity="0.9"/>
+  </svg>
+  <div class="wrap">
+    <div>
+      <div class="hero-eyebrow">Leadership Development & Culture Transformation</div>
+      <h1>Hina Vadchhedia — <em>23 years</em> of growing people and the organizations around them.</h1>
+      <p class="tagline">I build leadership capability and values-driven culture in family-owned and mid-sized enterprises — from the training room to the boardroom, across Operations, HR, BPO and Manufacturing.</p>
+      <div class="pills">
+        <a class="pill" href="mailto:hina.vad@gmail.com">✉ hina.vad@gmail.com</a>
+        <a class="pill" href="tel:+918485952678">☎ +91 84859 52678</a>
+        <a class="pill" href="https://www.linkedin.com/in/learningwithhina/" target="_blank" rel="noopener">in LinkedIn</a>
+        <span class="pill">📍 Mumbai, India</span>
+      </div>
+    </div>
+    <div class="hero-photo">
+      <img src="images/hero-podium.jpg" alt="Hina Vadchhedia speaking at a conference podium">
+      <div class="hero-caption">Speaking at PIP by Arete — Sustainable Future Summit, Gujarat</div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="wrap about-grid">
+    <div>
+      <div class="label">Profile</div>
+      <h2 style="margin-top:10px;">Behavioural change, made measurable.</h2>
+      <p>Leadership Development &amp; Culture Transformation professional with 20+ years of cross-industry experience spanning Operations, HR, BPO, Manufacturing, and Organizational Capability Building.</p>
+      <p>I design initiatives that strengthen leadership capability, align organizational values, and drive measurable behavioural change — with proven expertise influencing executive behaviour and embedding values-driven culture in businesses of 10,000+ employees.</p>
+      <p>My work spans succession planning, high-potential development, and strategic talent advisory — translating corporate values into leadership behaviours people can actually practice, backed by data-driven insights and psychometric tools.</p>
+    </div>
+    <div class="stat-block">
+      <div class="stat"><div class="num">23</div><div class="desc">years across Operations, HR, BPO, Manufacturing &amp; L&amp;D</div></div>
+      <div class="stat"><div class="num">10,000+</div><div class="desc">employee organizations where she has driven leadership &amp; culture change</div></div>
+      <div class="stat"><div class="num">100+</div><div class="desc">users onboarded to a cloud LMS she deployed end‑to‑end</div></div>
+      <div class="stat"><div class="num">7</div><div class="desc">professional certifications, from coaching to psychometrics to instructional design</div></div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap"><div class="rule"></div></div>
+
+<!-- CAREER TIMELINE -->
+<section id="experience">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="label">Career Timeline</div>
+      <h2>Widening rings of responsibility.</h2>
+    </div>
+
+    <div class="timeline">
+      <div class="t-item current">
+        <div class="t-ring"></div>
+        <div class="t-date">Since Oct 2021 — Present</div>
+        <div class="t-role">Learning &amp; Development Head</div>
+        <div class="t-org">Arete Group of Companies · Vapi, Gujarat</div>
+        <div class="t-desc">Leading enterprise-wide leadership development and culture transformation — including a company-wide Values Playshop (see below), leadership pipeline design, executive coaching, and LMS deployment across 100+ users.</div>
+      </div>
+
+      <div class="t-item">
+        <div class="t-ring"></div>
+        <div class="t-date">Feb 2016 — May 2019</div>
+        <div class="t-role">Learning &amp; Development Specialist</div>
+        <div class="t-org">BIC Cello India Pvt. Ltd. · Vapi, Gujarat</div>
+        <div class="t-desc">Designed and ran multi-modal learning programs — instructor-led, e-learning, mentoring and on-the-job experiential training — to close skill gaps identified through structured Training Needs Analysis.</div>
+      </div>
+
+      <div class="t-item">
+        <div class="t-ring"></div>
+        <div class="t-date">Feb 2015 — Jan 2016</div>
+        <div class="t-role">Training &amp; HR Manager</div>
+        <div class="t-org">Prime Healthcare Products Pvt. Ltd. (3rd-party unit for HUL) · Daman, UT</div>
+        <div class="t-desc">Owned training and HR operations for a third-party manufacturing unit serving HUL, building capability and compliance in a fast-paced production environment.</div>
+      </div>
+
+      <div class="t-item">
+        <div class="t-ring"></div>
+        <div class="t-date">Jan 2012 — Dec 2014</div>
+        <div class="t-role">Business Development Partner</div>
+        <div class="t-org">Pacific HR Consultants · Daman, UT</div>
+        <div class="t-desc">Advised client organizations on talent strategy, applying an HR consulting lens that later shaped her approach to leadership advisory work.</div>
+      </div>
+
+      <div class="t-item">
+        <div class="t-ring"></div>
+        <div class="t-date">May 2007 — Dec 2011</div>
+        <div class="t-role">Team Operations &amp; Training Manager — CS</div>
+        <div class="t-org">3 Global Services Pvt. Ltd. (now Tech Mahindra) · Mumbai</div>
+        <div class="t-desc">Ran operations and training for large customer service teams, the foundation for her enterprise-scale L&amp;D career.</div>
+      </div>
+
+      <div class="t-item">
+        <div class="t-ring"></div>
+        <div class="t-date">Jul 1999 — Apr 2007</div>
+        <div class="t-role">Team Leader — Customer Services &amp; Training</div>
+        <div class="t-org">First Source Solutions Ltd. · Mumbai</div>
+        <div class="t-desc">Started her people-development career on the frontline — leading teams and delivering training in a high-volume BPO environment.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SPOTLIGHT: VALUES PLAYSHOP -->
+<section class="spotlight">
+  <div class="wrap">
+    <div>
+      <div class="label">Culture Transformation in Action</div>
+      <h2 style="margin-top:10px;">The Arete Values Playshop.</h2>
+      <p>To move Arete's four core values — Excellence, Empathy, Empowerment, Resilience — from posters into daily behaviour, Hina designed and led a company-wide "Playshop": part performance, part workshop, built around live music, storytelling and interactive exercises.</p>
+      <p>The initiative turned an abstract values statement into a shared, felt experience for the whole organization — the kind of culture work that sits at the centre of her practice.</p>
+      <div class="tag-row">
+        <span class="tag">Excellence</span>
+        <span class="tag">Empathy</span>
+        <span class="tag">Empowerment</span>
+        <span class="tag">Resilience</span>
+      </div>
+    </div>
+    <div class="spotlight-img">
+      <img src="images/playshop.jpg" alt="Values Playshop event at Arete, with live band and values banner on stage">
+    </div>
+  </div>
+</section>
+
+<!-- CULTURE INITIATIVES -->
+<section id="initiatives">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="label">Culture Initiatives</div>
+      <h2>Values, lived out in nine different ways.</h2>
+    </div>
+    <div class="init-grid">
+      <div class="init-card photo">
+        <img src="images/sarathi-program.jpg" alt="Hina Vadchhedia facilitating the Sarathi program training session for drivers">
+        <div class="init-body">
+          <div class="init-title">Sarathi Program</div>
+          <div class="init-desc">A dedicated training &amp; feedback system built for drivers — extending culture work to every frontline role, not just office staff.</div>
+        </div>
+      </div>
+      <div class="init-card photo">
+        <img src="images/kodo-offsite.jpg" alt="Team at the Kodo offsite">
+        <div class="init-body">
+          <div class="init-title">Kodo Offsite</div>
+          <div class="init-desc">An offsite built around team activities and recognition — turning values conversations into shared, memorable experience.</div>
+        </div>
+      </div>
+      <div class="init-card photo">
+        <img src="images/jenga-activity.jpg" alt="Jenga blocks with values cards reading Resilience, Excellence, Empathy">
+        <div class="init-body">
+          <div class="init-title">Jenga Activity</div>
+          <div class="init-desc">A values reminder on every desk — playful, tactile reinforcement of Excellence, Empathy, Empowerment and Resilience.</div>
+        </div>
+      </div>
+      <div class="init-card text-only">
+        <div class="init-title">Culture Guide — Do's &amp; Don'ts</div>
+        <div class="init-desc">A practical reference translating abstract values into everyday behavioural expectations.</div>
+      </div>
+      <div class="init-card text-only">
+        <div class="init-title">Value Ambassadors</div>
+        <div class="init-desc">A peer network of employees nominated to model and champion the values day-to-day.</div>
+      </div>
+      <div class="init-card text-only">
+        <div class="init-title">Danglers, Stickers &amp; Standees</div>
+        <div class="init-desc">Ambient visual reinforcement placed across the workplace to keep values top-of-mind.</div>
+      </div>
+      <div class="init-card text-only">
+        <div class="init-title">In-House Podcast</div>
+        <div class="init-desc">Shot and premiered at the amphitheatre — episodes on Empathy, Resilience and Empowerment told in employees' own voices.</div>
+      </div>
+      <div class="init-card text-only">
+        <div class="init-title">Values Video Course</div>
+        <div class="init-desc">A 7-chapter certification course produced at Ameer Media House, formalizing values training into a completable learning path.</div>
+      </div>
+      <div class="init-card text-only">
+        <div class="init-title">Theatre-Style Playshop</div>
+        <div class="init-desc">Live music and performance woven into the values workshop — see the full story above.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMPETENCIES -->
+<section id="competencies">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="label">Core Competencies</div>
+      <h2>Where she adds value.</h2>
+    </div>
+    <div class="comp-grid">
+      <div class="comp-cell"><div class="idx">01</div><div class="title">Strategic Leadership Development &amp; Capability Programs</div></div>
+      <div class="comp-cell"><div class="idx">02</div><div class="title">Culture Transformation &amp; Organizational Change Enablement</div></div>
+      <div class="comp-cell"><div class="idx">03</div><div class="title">Executive Coaching, Mentoring &amp; Performance Advisory</div></div>
+      <div class="comp-cell"><div class="idx">04</div><div class="title">Talent Assessment &amp; Competency Mapping</div></div>
+      <div class="comp-cell"><div class="idx">05</div><div class="title">High-Potential &amp; Leadership Pipeline Development</div></div>
+      <div class="comp-cell"><div class="idx">06</div><div class="title">Strategic Program Design &amp; Implementation</div></div>
+      <div class="comp-cell"><div class="idx">07</div><div class="title">Organizational Capability Building &amp; Training Needs Analysis</div></div>
+      <div class="comp-cell"><div class="idx">08</div><div class="title">Behavioral Development &amp; Leadership Analytics</div></div>
+      <div class="comp-cell"><div class="idx">09</div><div class="title">Digital Learning Strategy &amp; LMS Enablement</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="moments">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="label">Moments</div>
+      <h2>On stage and with the team.</h2>
+    </div>
+    <div class="gallery">
+      <figure class="g1"><img src="images/group-conference.jpg" alt="Group photo at the PIP by Arete Sustainable Future summit"><figcaption>PIP by Arete — Sustainable Future Summit, Gujarat</figcaption></figure>
+      <figure><img src="images/team-values.jpg" alt="Arete team photo with values banner"><figcaption>Arete team, with the Excellence–Empathy–Empowerment–Resilience banner</figcaption></figure>
+      <figure><img src="images/podium-1.jpg" alt="Hina Vadchhedia speaking at a podium"><figcaption>Keynote address, PIP by Arete</figcaption></figure>
+      <figure><img src="images/stage-wide.jpg" alt="Hina Vadchhedia addressing the stage"><figcaption>Addressing the summit floor</figcaption></figure>
+      <figure><img src="images/stage-side.jpg" alt="Hina Vadchhedia speaking, side angle"><figcaption>Closing remarks</figcaption></figure>
+      <figure><img src="images/training-session.jpg" alt="Hina Vadchhedia with a full training cohort in a classroom setting"><figcaption>Wrapping up a leadership training session</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION & CERTIFICATIONS -->
+<section id="education">
+  <div class="wrap edu-grid">
+    <div>
+      <div class="label" style="margin-bottom:20px;">Education</div>
+      <ul class="edu-list">
+        <li><span class="edu-year">2023</span><span class="edu-name">Organizational Development</span><br><span class="edu-sub">ODA &amp; Tata Institute of Social Sciences (TISS)</span></li>
+        <li><span class="edu-year">2023</span><span class="edu-name">ICC International Certificate for Coaching</span><br><span class="edu-sub">CPD, UK — 44 hours of coaching practice</span></li>
+        <li><span class="edu-year">2014</span><span class="edu-name">MBA, HR &amp; Entrepreneurship Management</span><br><span class="edu-sub">Indian Institute of Business Management &amp; Studies, Mumbai</span></li>
+        <li><span class="edu-year">—</span><span class="edu-name">Diploma in Training &amp; Development</span><br><span class="edu-sub">ISTD, Indian Society for Training, Delhi</span></li>
+      </ul>
+    </div>
+    <div>
+      <div class="label" style="margin-bottom:20px;">Certifications</div>
+      <ul class="edu-list">
+        <li><span class="edu-year">In Progress</span><span class="edu-name">ACC Coach Training &amp; Certification</span><br><span class="edu-sub">80 hrs ICF-accredited training, Grow More Avenues</span></li>
+        <li><span class="edu-year">2025</span><span class="edu-name">Certified Psychometric Interpreter</span><br><span class="edu-sub">BAT5 Tools — FITS, 4Cs, PPC20, CPA &amp; BPA, The Assessment World &amp; OMI</span></li>
+        <li><span class="edu-year">—</span><span class="edu-name">Six Sigma (Certified Yellow Belt)</span><br><span class="edu-sub">Process improvement &amp; quality management</span></li>
+        <li><span class="edu-year">—</span><span class="edu-name">Certified Transactional Analysis — TA 101</span><br><span class="edu-sub">Behavioral understanding &amp; communication</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER / CONTACT -->
+<footer id="contact">
+  <div class="wrap">
+    <div>
+      <div class="label" style="color:#D8C084;">Get in touch</div>
+      <h2 style="margin-top:10px;">Let's talk about your leadership &amp; culture priorities.</h2>
+    </div>
+    <div class="contact-row">
+      <a class="contact-pill" href="mailto:hina.vad@gmail.com">✉ hina.vad@gmail.com</a>
+      <a class="contact-pill" href="tel:+918485952678">☎ +91 84859 52678</a>
+      <a class="contact-pill" href="https://www.linkedin.com/in/learningwithhina/" target="_blank" rel="noopener">in linkedin.com/in/learningwithhina</a>
+    </div>
+    <div class="foot-note">Hina Vadchhedia — Mumbai, India · English · Hindi · Gujarati</div>
+  </div>
+</footer>
+
+</body>
+</html>
